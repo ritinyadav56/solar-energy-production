@@ -10,4 +10,4 @@ lightgbm
 catboost
 joblib
 shap
-category_encoders
+category_encoders==2.8.1
