@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn==1.7.2
+xgboost
+lightgbm
+catboost
+joblib
+shap
+category_encoders
